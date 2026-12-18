@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b16"><meta name="description" content="Play an air guitar with hand tracking in your browser.">
+<title>IRON AIR — Gesture Guitar Studio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">IA</span><span>IRON<span class="cyan"> AIR</span><small>GESTURE GUITAR STUDIO</small></span></a><div class="top-status"><i id="statusDot"></i><span id="statusText">SYSTEM STANDBY</span></div><a class="github" href="https://github.com/" target="_blank" rel="noreferrer">WEB EDITION <b>↗</b></a></header>
+<main>
+<section class="hero"><div class="eyebrow">✦ REAL-TIME HAND TRACKING · WEB AUDIO</div><h1>PLAY THE AIR.<br><span>OWN THE SOUND.</span></h1><p>Draw glowing strings with a pinch. Strum them with your fingertips. No guitar. No downloads. Just your camera.</p></section>
+<section class="studio">
+ <div class="studio-head"><div><div class="eyebrow">01 / LIVE PERFORMANCE</div><h2>HOLOGRAPHIC STAGE</h2></div><div class="live-pill"><span></span> LIVE FEED</div></div>
+ <div class="stage-wrap"><video id="video" playsinline muted></video><canvas id="stage"></canvas><div class="stage-overlay" id="placeholder"><div class="target">◎</div><h3>YOUR STAGE IS WAITING</h3><p>Connect a camera to begin your performance.</p><button class="primary" id="startBtn">◉ &nbsp; ACTIVATE CAMERA</button></div><div class="stage-hud"><span id="resolution">CAM — OFFLINE</span><span id="handCount">HANDS 0 / 2</span><span id="fps">TRACKING — IDLE</span></div><div class="rec-indicator" id="recIndicator"><i></i> REC</div></div>
+ <div class="control-grid">
+  <div class="control-card"><label>CAMERA INPUT</label><select id="cameraSelect"><option value="">Default camera</option></select><small id="cameraHelp">Allow camera permission to list devices.</small></div>
+  <div class="control-card"><label>CAPTURE QUALITY</label><select id="quality"><option value="3840x2160">4K · 2160p</option><option value="2560x1440">QHD · 1440p</option><option value="1920x1080" selected>FULL HD · 1080p</option><option value="1280x720">HD · 720p</option></select><small>Uses the closest mode supported by your camera.</small></div>
+  <div class="control-card"><label>VISUAL MODE</label><select id="visualMode"><option value="normal">Arc Reactor · Cyan</option><option value="dark">Midnight · Deep glow</option><option value="plasma">Plasma · Orange</option></select><small>Changes the holographic stage look.</small></div>
+ </div>
+ <div class="actions"><button class="secondary" id="clearBtn">⌫ &nbsp; CLEAR STRINGS</button><button class="secondary" id="undoBtn">↶ &nbsp; UNDO</button><button class="secondary" id="soundBtn">♫ &nbsp; SOUND ON</button><button class="record" id="recordBtn" disabled>● &nbsp; START RECORDING</button></div>
+ <div class="tipline"><span>GESTURE GUIDE</span><div><b>PINCH + DRAG</b> Draw a string <i>·</i> <b>SWIPE INDEX / MIDDLE</b> Play a note</div></div>
+</section>
+<section class="bottom-grid"><article class="info-card"><div class="eyebrow">02 / HOW TO PLAY</div><h3>MAKE MUSIC WITH MOTION.</h3><ol><li><b>Allow camera access</b><span>Use HTTPS and approve the browser permission.</span></li><li><b>Draw your strings</b><span>Bring thumb and index finger together, drag, then release.</span></li><li><b>Strum the air</b><span>Swipe your index or middle fingertip across a glowing string.</span></li></ol></article><article class="info-card metrics"><div class="eyebrow">03 / PERFORMANCE DATA</div><div class="metric"><span>ACTIVE STRINGS</span><b id="stringCount">00</b></div><div class="metric"><span>CAMERA MODE</span><b id="modeMetric">—</b></div><div class="metric"><span>RECORDING</span><b id="recordMetric">READY</b></div><p class="note">4K recording requires a camera and browser that expose a genuine 3840 × 2160 capture mode. The app never invents detail by upscaling.</p></article></section>
+<footer><span>IRON AIR / BROWSER EDITION</span><span>BUILT FOR THE NEXT DIMENSION <b>✦</b></span></footer>
+</main><script type="module" src="app.js"></script></body></html>
