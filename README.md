@@ -1,35 +1,46 @@
-# IRON AIR — Browser Edition
+# ⚡ IRON AIR — The Ultimate Browser Air Guitar Experience
 
-A Netlify-ready browser conversion of the original Python/OpenCV Air Guitar. It uses the browser camera, MediaPipe Tasks Vision hand landmarks, Canvas glow rendering, and Web Audio plucked-string synthesis.
+<p align="center">
+  <strong>🦾 Turn Your Hand Gestures Into Music.</strong>
+  <br/>
+  A futuristic, gesture-controlled Air Guitar experience inspired by Iron Man technology.
+</p>
 
-## Run locally
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Web%20Browser-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hand%20Tracking-MediaPipe-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Audio-Web%20Audio%20API-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=for-the-badge" />
+</p>
 
-Because camera access requires a secure context, use a local web server rather than opening `index.html` directly:
+---
 
-```bash
-python -m http.server 8000
-```
+## 🚀 Project Overview
 
-Open http://localhost:8000 in Chrome or Edge and allow camera access.
+**IRON AIR** transforms your webcam into a virtual musical instrument.
 
-## Deploy to Netlify
+Forget physical guitar strings. Use your hands to draw virtual strings, swipe across them, and create sounds in real time.
 
-1. Create a GitHub repository and upload the contents of this folder.
-2. In Netlify choose **Add new project → Import an existing project**.
-3. Connect the GitHub repository.
-4. Build command: leave blank. Publish directory: `.`
-5. Deploy. Netlify supplies HTTPS, required for camera access.
+Powered by browser-based hand tracking, Canvas rendering, and Web Audio synthesis, this project brings an interactive futuristic music experience directly to your browser.
 
-You can also drag this folder (or its ZIP contents) into Netlify Drop.
+## ✨ Features
 
-## Camera / 4K notes
+| Feature | Description |
+|---|---|
+| 🖐️ AI Hand Tracking | Real-time hand landmark detection using MediaPipe |
+| ⚡ Gesture Interaction | Draw and play virtual strings using hand movements |
+| 🔥 Visual Effects | Glowing Canvas-based rendering |
+| 🎸 Virtual Guitar | Plucked-string sound synthesis |
+| 🎥 Video Recording | Record and download performances in WebM |
+| 📷 Camera Selection | Select a supported browser camera |
+| 📺 Resolution Selection | Request available camera resolutions, including 4K where supported |
+| 🔊 Sound Controls | Toggle sound and interact with virtual strings |
 
-The app requests the selected resolution as an ideal camera mode and reads the actual dimensions supplied by the browser. A genuine 3840×2160 camera mode is required for genuine 4K. Browser, camera firmware, USB bandwidth, OS camera settings, and GPU capability can limit resolution or tracking speed. The app does not upscale lower-resolution camera frames and claim they are native 4K.
+## 🎮 How to Play
 
-Video is recorded from the processed canvas as WebM (browser-native MediaRecorder format), not MP4. Chrome/Edge are recommended. Recording is local to the device; no camera feed is uploaded to a server.
-
-## Controls
-
-- Pinch thumb and index finger, drag, release: draw a string.
-- Swipe index or middle fingertip through a string: play it.
-- Clear strings / undo / sound toggle / record and download are available below the stage.
+1. Open the application in Chrome or Edge.
+2. Allow camera access.
+3. Show your hand in front of the camera.
+4. Pinch your thumb and index finger together.
+5. Drag to draw a virtual guitar string.
+6. Release your fingers.
